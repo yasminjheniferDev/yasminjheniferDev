@@ -1,5 +1,5 @@
 
-# Olá, eu Yasmin Jhenifer 👩‍💻✅️
+# Olá, sou Yasmin Jhenifer 👩‍💻✅️
 
 Estou me formando em **Análise e Desenvolvimento de Sistemas**, com foco em **Java back-end**.
 Meu objetivo é criar sistemas completos, desde a lógica até a API.
