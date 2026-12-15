@@ -1,11 +1,12 @@
 
-# Olá, eu sou a Yasmin 👩‍💻✅️
+# Olá, eu Yasmin Jhenifer 👩‍💻✅️
 
 Estou me formando em **Análise e Desenvolvimento de Sistemas**, com foco em **Java back-end**.
 Meu objetivo é criar sistemas completos, desde a lógica até a API.
 
-## 📚 Minha trilha de estudos
-Bootcamp **Itaú - Java com Inteligência Artificial** (DIO), com 45 horas de conteúdo.
+## 📚 Minha trilha de estudos dos Bootcamps👇🏻👇🏻
+
+01- Bootcamp **Itaú - Java com Inteligência Artificial** (DIO), com 45 horas de conteúdo.
 
 - [ ] Fundamentos de IA: machine learning, LLMs, IA generativa e agentes
 - [ ] Fundamentos de Java
