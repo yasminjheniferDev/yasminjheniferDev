@@ -4,17 +4,7 @@
 Estou me formando em **Análise e Desenvolvimento de Sistemas**, com foco em **Java back-end**.
 Meu objetivo é criar sistemas completos, desde a lógica até a API.
 
-## 📚 Minha trilha de estudos dos Bootcamps👇🏻👇🏻
-
-01- Bootcamp **Itaú - Java com Inteligência Artificial** (DIO), com 45 horas de conteúdo.
-
-- [ ] Fundamentos de IA: machine learning, LLMs, IA generativa e agentes
-- [ ] Fundamentos de Java
-- [ ] Programação Orientada a Objetos (POO)
-- [ ] Spring Boot
-- [ ] Integração de IA generativa em aplicações Java
-- [ ] Projeto final: API com reconhecimento de fala
-      
+     
 Também estudo Java por conta própria.
  
 Sigo praticando todos os dias, com Git e GitHub.
