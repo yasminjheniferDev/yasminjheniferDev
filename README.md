@@ -21,7 +21,6 @@ Sigo praticando todos os dias, com Git e GitHub.
 
 ## 🚀 Projetos
 - [Exercícios Diários com Java](https://github.com/yasminjheniferDev/exercicios-diarios-com-java)
-- API com reconhecimento de fala (em breve)
 
 ## 🛠️ Tecnologias
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
